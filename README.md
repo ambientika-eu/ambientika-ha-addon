@@ -1,3 +1,5 @@
+🌐 **EN** · [DE](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.de.md) · [IT](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.it.md) · [FR](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.fr.md) · [ES](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.es.md) · [NL](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.nl.md) · [PL](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.pl.md) · [PT](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.pt.md) · [SV](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.sv.md) · [DA](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.da.md) · [CS](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.cs.md) · [SL](https://github.com/ambientika-eu/ambientika-ha-addon/blob/main/README.sl.md)
+
 # Ambientika Add-ons for Home Assistant
 
 <p align="center">
@@ -195,6 +197,14 @@ protection always has priority.
 The full user documentation is in
 [`ambientika_mqtt_bridge/DOCS.md`](ambientika_mqtt_bridge/DOCS.md); Home Assistant
 shows it in the add-on's **Documentation** tab.
+
+---
+
+## With or without the cloud
+
+The Ambientika MQTT Bridge reads and controls the units through the Ambientika cloud, so it needs internet access.
+
+For power users who want to be independent of our servers there is the [Ambientika Local App](https://github.com/ambientika-eu/ambientika-local-app): in its local mode the units talk directly to your home server, entirely without the cloud. In Home Assistant the units then appear through MQTT, with the same entities as with the add-on Ambientika MQTT Bridge (`HA_DISCOVERY_PROFILE=addon`).
 
 ---
 
